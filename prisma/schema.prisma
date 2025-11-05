@@ -1,0 +1,51 @@
+// prisma/schema.prisma
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Lead {
+  id             Int       @id @default(autoincrement())
+  createdAt      DateTime  @default(now())
+
+  // identifiers
+  documentNumber String?   @unique
+
+  // core
+  businessName   String
+  filingDate     DateTime
+
+  entityType     String?
+  status         String?
+
+  // location
+  address        String?
+  city           String?
+  state          String?
+  zip            String?
+
+  // owner/contact
+  ownerName      String?
+  ownerRole      String?
+  website        String?
+  email          String?
+  phone          String?
+
+  // Add these to your Lead model (optional but recommended)
+enrichmentStatus     String?   // 'pending' | 'done' | 'skipped' | 'failed'
+enrichmentAttempts   Int?      @default(0)
+lastEnrichedAt       DateTime?
+enrichmentConfidence Int?      // 0-100
+enrichmentProvider   String?   // 'hunter' | 'serpapi' | 'places' | etc.
+
+
+  // scoring / provenance
+  aiScore        Int?
+  source         String?
+
+  @@index([city, state, filingDate])
+}

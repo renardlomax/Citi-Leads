@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/renar/citi-leads/app/page.jsx"],"sourcesContent":["// app/page.jsx\r\n\"use client\";\r\nimport { useEffect } from \"react\";\r\nimport { useRouter } from \"next/navigation\";\r\n\r\nexport default function Home() {\r\n  const router = useRouter();\r\n  useEffect(() => { router.replace(\"/leads\"); }, [router]);\r\n  return null;\r\n}\r\n"],"names":[],"mappings":"AAAA,eAAe;;;;;AAEf;AACA;;AAFA;;;AAIe,SAAS;;IACtB,MAAM,SAAS,IAAA,kJAAS;IACxB,IAAA,0KAAS;0BAAC;YAAQ,OAAO,OAAO,CAAC;QAAW;yBAAG;QAAC;KAAO;IACvD,OAAO;AACT;GAJwB;;QACP,kJAAS;;;KADF","debugId":null}},
+    {"offset": {"line": 41, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/renar/citi-leads/node_modules/next/navigation.js"],"sourcesContent":["module.exports = require('./dist/client/components/navigation')\n"],"names":[],"mappings":"AAAA,OAAO,OAAO","ignoreList":[0],"debugId":null}}]
+}
