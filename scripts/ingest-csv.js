@@ -6,7 +6,7 @@ import { PrismaClient } from "@prisma/client";
 
 const prisma = new PrismaClient();
 
-const INPUT_FILE = path.join("scripts", "data", "20251103c.txt");
+const INPUT_FILE = path.join("scripts", "data", "20251207c.txt");
 const DEFAULT_DATE = new Date();
 const AFLAL = "AFLAL";
 const OWNER_ROLES = ["AMBRP","AMBR","MGR P","MGR","P","PD","STD","MGRP","MGRD","VP","CEO","CFO"];

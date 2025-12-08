@@ -1,81 +1,12 @@
-[00:00:01.476] Server  LOG      ✓ Ready in 1007ms
-[00:00:46.297] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:46.549] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
-
-- A server/client branch `if (typeof window !== 'undefined')`.
-- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
-- Date formatting in a user's locale which doesn't match the server.
-- External changing data without sending a snapshot of it along with the HTML.
-- Invalid HTML tag nesting.
-
-It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
-
-%s%s https://react.dev/link/hydration-mismatch 
-
-  ...
-    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
-      <AppDevOverlayErrorBoundary globalError={[...]}>
-        <ReplaySsrOnlyErrors>
-        <DevRootHTTPAccessFallbackBoundary>
-          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
-            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
-              <RedirectBoundary>
-                <RedirectErrorBoundary router={{...}}>
-                  <Head>
-                  <__next_root_layout_boundary__>
-                    <SegmentViewNode type="layout" pagePath="layout.jsx">
-                      <SegmentTrieNode>
-                      <RootLayout>
-                        <html lang="en">
-                          <body
-                            style={{fontFamily:"ui-sans-se..."}}
--                           data-new-gr-c-s-check-loaded="14.1260.0"
--                           data-gr-ext-installed=""
-                          >
-                  ...
-
-[00:01:51.693] Server  LOG      ✓ Compiled in 16ms
-[00:03:10.525] Server  LOG      ✓ Compiled in 24ms
-[00:08:59.305] Server  LOG     prisma:error "Error in PostgreSQL connection: Error { kind: Closed, cause: None }"
-[00:08:59.306] Server  LOG     prisma:error "Error in PostgreSQL connection: Error { kind: Closed, cause: None }"
-[00:08:59.306] Server  LOG     prisma:error "Error in PostgreSQL connection: Error { kind: Closed, cause: None }"
-[00:08:59.307] Server  LOG     prisma:error "Error in PostgreSQL connection: Error { kind: Closed, cause: None }"
-[00:19:21.960] Server  LOG      ✓ Compiled in 90ms
-[00:19:37.113] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:19:37.279] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
-
-- A server/client branch `if (typeof window !== 'undefined')`.
-- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
-- Date formatting in a user's locale which doesn't match the server.
-- External changing data without sending a snapshot of it along with the HTML.
-- Invalid HTML tag nesting.
-
-It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
-
-%s%s https://react.dev/link/hydration-mismatch 
-
-  ...
-    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
-      <AppDevOverlayErrorBoundary globalError={[...]}>
-        <ReplaySsrOnlyErrors>
-        <DevRootHTTPAccessFallbackBoundary>
-          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
-            <HTTPAccessFallbackErrorBoundary pathname="/leads" notFound={<NotAllowedRootHTTPFallbackError>} ...>
-              <RedirectBoundary>
-                <RedirectErrorBoundary router={{...}}>
-                  <Head>
-                  <__next_root_layout_boundary__>
-                    <SegmentViewNode type="layout" pagePath="layout.jsx">
-                      <SegmentTrieNode>
-                      <RootLayout>
-                        <html lang="en">
-                          <body
-                            style={{fontFamily:"ui-sans-se..."}}
--                           data-new-gr-c-s-check-loaded="14.1260.0"
--                           data-gr-ext-installed=""
-                          >
-                  ...
-
-[00:20:13.387] Server  LOG      ✓ Compiled in 32ms
-[00:25:15.304] Server  LOG     prisma:error "Error in PostgreSQL connection: Error { kind: Closed, cause: None }"
-[00:25:15.306] Server  LOG     prisma:error "Error in PostgreSQL connection: Error { kind: Closed, cause: None }"
+[00:00:01.388] Server  LOG      ✓ Ready in 942ms
+[00:00:07.729] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:30.956] Server  LOG     prisma:error "Error in PostgreSQL connection: Error { kind: Closed, cause: None }"
+[00:13:30.957] Server  LOG     prisma:error "Error in PostgreSQL connection: Error { kind: Closed, cause: None }"
+[00:13:30.958] Server  LOG     prisma:error "Error in PostgreSQL connection: Error { kind: Closed, cause: None }"
+[00:13:30.959] Server  LOG     prisma:error "Error in PostgreSQL connection: Error { kind: Closed, cause: None }"
+[00:13:30.961] Server  LOG     prisma:error "Error in PostgreSQL connection: Error { kind: Closed, cause: None }"
+[00:13:30.962] Server  LOG     prisma:error "Error in PostgreSQL connection: Error { kind: Closed, cause: None }"
+[00:13:30.963] Server  LOG     prisma:error "Error in PostgreSQL connection: Error { kind: Closed, cause: None }"
+[00:19:28.051] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:24:43.326] Server  LOG     prisma:error "Error in PostgreSQL connection: Error { kind: Closed, cause: None }"
+[00:24:43.326] Server  LOG     prisma:error "Error in PostgreSQL connection: Error { kind: Closed, cause: None }"

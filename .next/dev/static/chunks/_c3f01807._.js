@@ -148,7 +148,7 @@ function LeadsPage() {
                 },
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        children: loading ? "Loading…" : `${total.toLocaleString()} results`
+                        children: loading ? "Loading" : `${total.toLocaleString()} results`
                     }, void 0, false, {
                         fileName: "[project]/app/leads/page.jsx",
                         lineNumber: 107,
@@ -266,7 +266,7 @@ function LeadsPage() {
                         },
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                placeholder: "Business name…",
+                                placeholder: "Business name",
                                 value: name,
                                 onChange: (e)=>{
                                     setName(e.target.value);
@@ -279,7 +279,7 @@ function LeadsPage() {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                placeholder: "City…",
+                                placeholder: "City",
                                 value: city,
                                 onChange: (e)=>{
                                     setCity(e.target.value);
@@ -292,7 +292,7 @@ function LeadsPage() {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                placeholder: "State…",
+                                placeholder: "State",
                                 value: state,
                                 onChange: (e)=>{
                                     setState(e.target.value);
@@ -305,7 +305,7 @@ function LeadsPage() {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                placeholder: "Address…",
+                                placeholder: "Address",
                                 value: address,
                                 onChange: (e)=>{
                                     setAddress(e.target.value);
@@ -318,7 +318,7 @@ function LeadsPage() {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                placeholder: "Zip…",
+                                placeholder: "Zip",
                                 value: zip,
                                 onChange: (e)=>{
                                     setZip(e.target.value);
@@ -331,7 +331,7 @@ function LeadsPage() {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                placeholder: "Owner…",
+                                placeholder: "Owner",
                                 value: owner,
                                 onChange: (e)=>{
                                     setOwner(e.target.value);
@@ -580,10 +580,15 @@ function LeadsPage() {
 _s(LeadsPage, "q2jYPXSc+LbW0VO7JOfsVYbcle4=");
 _c = LeadsPage;
 /* small presentational helpers */ const inp = {
-    border: "1px solid #ddd",
-    borderRadius: 6,
-    padding: "8px 10px",
-    width: "100%"
+    background: "#fff",
+    border: "1px solid #d1d5db",
+    borderRadius: 10,
+    padding: "10px 12px",
+    width: "100%",
+    boxSizing: "border-box",
+    boxShadow: "0 1px 1px rgba(0,0,0,0.03)",
+    marginRight: 8,
+    marginBottom: 10
 };
 function Th({ children }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
@@ -596,7 +601,7 @@ function Th({ children }) {
         children: children
     }, void 0, false, {
         fileName: "[project]/app/leads/page.jsx",
-        lineNumber: 291,
+        lineNumber: 297,
         columnNumber: 5
     }, this);
 }
@@ -611,7 +616,7 @@ function Td({ children }) {
         children: children
     }, void 0, false, {
         fileName: "[project]/app/leads/page.jsx",
-        lineNumber: 305,
+        lineNumber: 311,
         columnNumber: 5
     }, this);
 }

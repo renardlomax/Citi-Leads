@@ -90,7 +90,7 @@ function LeadsPage() {
     }
     const header = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMemo"])({
         "LeadsPage.useMemo[header]": ()=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "toolbar",
+                className: "header",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "title",
@@ -101,10 +101,10 @@ function LeadsPage() {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "toolbar-actions",
+                        className: "actions",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                            className: "btn",
                             onClick: resetFilters,
+                            className: "btn ghost",
                             children: "Reset Filters"
                         }, void 0, false, {
                             fileName: "[project]/app/leads/page.jsx",
@@ -128,31 +128,30 @@ function LeadsPage() {
                 className: "pagination",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        children: loading ? "Loading…" : `${total.toLocaleString()} results`
+                        children: loading ? "Loading" : `${total.toLocaleString()} results`
                     }, void 0, false, {
                         fileName: "[project]/app/leads/page.jsx",
-                        lineNumber: 82,
+                        lineNumber: 84,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "pager",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                className: "btn",
                                 onClick: {
                                     "LeadsPage.useMemo[pagination]": ()=>setPage({
                                             "LeadsPage.useMemo[pagination]": (p)=>Math.max(1, p - 1)
                                         }["LeadsPage.useMemo[pagination]"])
                                 }["LeadsPage.useMemo[pagination]"],
                                 disabled: page <= 1 || loading,
+                                className: "btn ghost",
                                 children: "Prev"
                             }, void 0, false, {
                                 fileName: "[project]/app/leads/page.jsx",
-                                lineNumber: 84,
+                                lineNumber: 86,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                className: "page-indicator",
                                 children: [
                                     "Page ",
                                     page,
@@ -161,33 +160,33 @@ function LeadsPage() {
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/leads/page.jsx",
-                                lineNumber: 91,
+                                lineNumber: 93,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                className: "btn",
                                 onClick: {
                                     "LeadsPage.useMemo[pagination]": ()=>setPage({
                                             "LeadsPage.useMemo[pagination]": (p)=>Math.min(pages, p + 1)
                                         }["LeadsPage.useMemo[pagination]"])
                                 }["LeadsPage.useMemo[pagination]"],
                                 disabled: page >= pages || loading,
+                                className: "btn ghost",
                                 children: "Next"
                             }, void 0, false, {
                                 fileName: "[project]/app/leads/page.jsx",
-                                lineNumber: 94,
+                                lineNumber: 96,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/leads/page.jsx",
-                        lineNumber: 83,
+                        lineNumber: 85,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/leads/page.jsx",
-                lineNumber: 81,
+                lineNumber: 83,
                 columnNumber: 7
             }, this)
     }["LeadsPage.useMemo[pagination]"], [
@@ -197,380 +196,353 @@ function LeadsPage() {
         total
     ]);
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "jsx-727981671509cefd" + " " + "container",
+        className: "jsx-bf03fcd7164bdefe" + " " + "wrap",
         children: [
             header,
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "jsx-727981671509cefd" + " " + "spacer",
+                className: "jsx-bf03fcd7164bdefe" + " " + "mt",
                 children: pagination
             }, void 0, false, {
                 fileName: "[project]/app/leads/page.jsx",
-                lineNumber: 110,
+                lineNumber: 112,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "jsx-727981671509cefd" + " " + "card",
-                children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "jsx-727981671509cefd" + " " + "filters",
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                placeholder: "Business name…",
-                                value: name,
-                                onChange: (e)=>{
-                                    setName(e.target.value);
-                                    setPage(1);
-                                },
-                                className: "jsx-727981671509cefd" + " " + "input"
-                            }, void 0, false, {
-                                fileName: "[project]/app/leads/page.jsx",
-                                lineNumber: 115,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                placeholder: "City…",
-                                value: city,
-                                onChange: (e)=>{
-                                    setCity(e.target.value);
-                                    setPage(1);
-                                },
-                                className: "jsx-727981671509cefd" + " " + "input"
-                            }, void 0, false, {
-                                fileName: "[project]/app/leads/page.jsx",
-                                lineNumber: 124,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                placeholder: "State…",
-                                value: state,
-                                onChange: (e)=>{
-                                    setState(e.target.value);
-                                    setPage(1);
-                                },
-                                className: "jsx-727981671509cefd" + " " + "input"
-                            }, void 0, false, {
-                                fileName: "[project]/app/leads/page.jsx",
-                                lineNumber: 133,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                placeholder: "Address…",
-                                value: address,
-                                onChange: (e)=>{
-                                    setAddress(e.target.value);
-                                    setPage(1);
-                                },
-                                className: "jsx-727981671509cefd" + " " + "input"
-                            }, void 0, false, {
-                                fileName: "[project]/app/leads/page.jsx",
-                                lineNumber: 142,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                placeholder: "Zip…",
-                                value: zip,
-                                onChange: (e)=>{
-                                    setZip(e.target.value);
-                                    setPage(1);
-                                },
-                                className: "jsx-727981671509cefd" + " " + "input"
-                            }, void 0, false, {
-                                fileName: "[project]/app/leads/page.jsx",
-                                lineNumber: 151,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                placeholder: "Owner…",
-                                value: owner,
-                                onChange: (e)=>{
-                                    setOwner(e.target.value);
-                                    setPage(1);
-                                },
-                                className: "jsx-727981671509cefd" + " " + "input"
-                            }, void 0, false, {
-                                fileName: "[project]/app/leads/page.jsx",
-                                lineNumber: 160,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                placeholder: "Doc #…",
-                                value: doc,
-                                onChange: (e)=>{
-                                    setDoc(e.target.value);
-                                    setPage(1);
-                                },
-                                className: "jsx-727981671509cefd" + " " + "input"
-                            }, void 0, false, {
-                                fileName: "[project]/app/leads/page.jsx",
-                                lineNumber: 169,
-                                columnNumber: 11
-                            }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/app/leads/page.jsx",
-                        lineNumber: 114,
-                        columnNumber: 9
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "jsx-727981671509cefd" + " " + "table-wrap",
-                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("table", {
-                            className: "jsx-727981671509cefd" + " " + "table",
-                            children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("thead", {
-                                    className: "jsx-727981671509cefd",
-                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tr", {
-                                        className: "jsx-727981671509cefd",
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
-                                                className: "jsx-727981671509cefd",
-                                                children: "Business"
-                                            }, void 0, false, {
-                                                fileName: "[project]/app/leads/page.jsx",
-                                                lineNumber: 185,
-                                                columnNumber: 17
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
-                                                className: "jsx-727981671509cefd",
-                                                children: "City"
-                                            }, void 0, false, {
-                                                fileName: "[project]/app/leads/page.jsx",
-                                                lineNumber: 186,
-                                                columnNumber: 17
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
-                                                className: "jsx-727981671509cefd",
-                                                children: "State"
-                                            }, void 0, false, {
-                                                fileName: "[project]/app/leads/page.jsx",
-                                                lineNumber: 187,
-                                                columnNumber: 17
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
-                                                className: "jsx-727981671509cefd",
-                                                children: "Address"
-                                            }, void 0, false, {
-                                                fileName: "[project]/app/leads/page.jsx",
-                                                lineNumber: 188,
-                                                columnNumber: 17
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
-                                                className: "jsx-727981671509cefd",
-                                                children: "Zip"
-                                            }, void 0, false, {
-                                                fileName: "[project]/app/leads/page.jsx",
-                                                lineNumber: 189,
-                                                columnNumber: 17
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
-                                                className: "jsx-727981671509cefd",
-                                                children: "Owner"
-                                            }, void 0, false, {
-                                                fileName: "[project]/app/leads/page.jsx",
-                                                lineNumber: 190,
-                                                columnNumber: 17
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
-                                                className: "jsx-727981671509cefd",
-                                                children: "Doc #"
-                                            }, void 0, false, {
-                                                fileName: "[project]/app/leads/page.jsx",
-                                                lineNumber: 191,
-                                                columnNumber: 17
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
-                                                className: "jsx-727981671509cefd",
-                                                children: "Filed"
-                                            }, void 0, false, {
-                                                fileName: "[project]/app/leads/page.jsx",
-                                                lineNumber: 192,
-                                                columnNumber: 17
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
-                                                className: "jsx-727981671509cefd",
-                                                children: "Source"
-                                            }, void 0, false, {
-                                                fileName: "[project]/app/leads/page.jsx",
-                                                lineNumber: 193,
-                                                columnNumber: 17
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
+                className: "jsx-bf03fcd7164bdefe" + " " + "filterCard",
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: "jsx-bf03fcd7164bdefe" + " " + "filterGrid",
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                            placeholder: "Business name…",
+                            value: name,
+                            onChange: (e)=>{
+                                setName(e.target.value);
+                                setPage(1);
+                            },
+                            className: "jsx-bf03fcd7164bdefe" + " " + "box"
+                        }, void 0, false, {
+                            fileName: "[project]/app/leads/page.jsx",
+                            lineNumber: 118,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                            placeholder: "City…",
+                            value: city,
+                            onChange: (e)=>{
+                                setCity(e.target.value);
+                                setPage(1);
+                            },
+                            className: "jsx-bf03fcd7164bdefe" + " " + "box"
+                        }, void 0, false, {
+                            fileName: "[project]/app/leads/page.jsx",
+                            lineNumber: 127,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                            placeholder: "State…",
+                            value: state,
+                            onChange: (e)=>{
+                                setState(e.target.value.toUpperCase());
+                                setPage(1);
+                            },
+                            maxLength: 2,
+                            className: "jsx-bf03fcd7164bdefe" + " " + "box"
+                        }, void 0, false, {
+                            fileName: "[project]/app/leads/page.jsx",
+                            lineNumber: 136,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                            placeholder: "Address…",
+                            value: address,
+                            onChange: (e)=>{
+                                setAddress(e.target.value);
+                                setPage(1);
+                            },
+                            className: "jsx-bf03fcd7164bdefe" + " " + "box"
+                        }, void 0, false, {
+                            fileName: "[project]/app/leads/page.jsx",
+                            lineNumber: 146,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                            placeholder: "ZIP…",
+                            value: zip,
+                            onChange: (e)=>{
+                                setZip(e.target.value);
+                                setPage(1);
+                            },
+                            inputMode: "numeric",
+                            className: "jsx-bf03fcd7164bdefe" + " " + "box"
+                        }, void 0, false, {
+                            fileName: "[project]/app/leads/page.jsx",
+                            lineNumber: 155,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                            placeholder: "Owner…",
+                            value: owner,
+                            onChange: (e)=>{
+                                setOwner(e.target.value);
+                                setPage(1);
+                            },
+                            className: "jsx-bf03fcd7164bdefe" + " " + "box"
+                        }, void 0, false, {
+                            fileName: "[project]/app/leads/page.jsx",
+                            lineNumber: 165,
+                            columnNumber: 11
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/app/leads/page.jsx",
+                    lineNumber: 116,
+                    columnNumber: 9
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/app/leads/page.jsx",
+                lineNumber: 115,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "jsx-bf03fcd7164bdefe" + " " + "tableWrap",
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("table", {
+                    className: "jsx-bf03fcd7164bdefe" + " " + "table",
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("thead", {
+                            className: "jsx-bf03fcd7164bdefe",
+                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tr", {
+                                className: "jsx-bf03fcd7164bdefe",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Th, {
+                                        children: "Business Name"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/leads/page.jsx",
+                                        lineNumber: 182,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Th, {
+                                        children: "City"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/leads/page.jsx",
+                                        lineNumber: 183,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Th, {
+                                        children: "State"
+                                    }, void 0, false, {
                                         fileName: "[project]/app/leads/page.jsx",
                                         lineNumber: 184,
                                         columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Th, {
+                                        children: "Address"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/leads/page.jsx",
+                                        lineNumber: 185,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Th, {
+                                        children: "Zip"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/leads/page.jsx",
+                                        lineNumber: 186,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Th, {
+                                        children: "Owner"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/leads/page.jsx",
+                                        lineNumber: 187,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Th, {
+                                        children: "Doc #"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/leads/page.jsx",
+                                        lineNumber: 188,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Th, {
+                                        children: "Filed"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/leads/page.jsx",
+                                        lineNumber: 189,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Th, {
+                                        children: "Source"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/leads/page.jsx",
+                                        lineNumber: 190,
+                                        columnNumber: 15
                                     }, this)
-                                }, void 0, false, {
-                                    fileName: "[project]/app/leads/page.jsx",
-                                    lineNumber: 183,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
-                                    className: "jsx-727981671509cefd",
-                                    children: [
-                                        rows.map((r, idx)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tr", {
-                                                className: "jsx-727981671509cefd" + " " + ((idx % 2 ? "zebra" : undefined) || ""),
-                                                children: [
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                        className: "jsx-727981671509cefd" + " " + "cell wrap",
-                                                        children: r.businessName
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/app/leads/page.jsx",
-                                                        lineNumber: 199,
-                                                        columnNumber: 19
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                        className: "jsx-727981671509cefd" + " " + "cell",
-                                                        children: r.city || "—"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/app/leads/page.jsx",
-                                                        lineNumber: 200,
-                                                        columnNumber: 19
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                        className: "jsx-727981671509cefd" + " " + "cell",
-                                                        children: r.state ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            className: "jsx-727981671509cefd" + " " + "pill",
-                                                            children: r.state
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/app/leads/page.jsx",
-                                                            lineNumber: 202,
-                                                            columnNumber: 32
-                                                        }, this) : "—"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/app/leads/page.jsx",
-                                                        lineNumber: 201,
-                                                        columnNumber: 19
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                        className: "jsx-727981671509cefd" + " " + "cell wrap",
-                                                        children: r.address || "—"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/app/leads/page.jsx",
-                                                        lineNumber: 204,
-                                                        columnNumber: 19
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                        className: "jsx-727981671509cefd" + " " + "cell mono",
-                                                        children: r.zip || "—"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/app/leads/page.jsx",
-                                                        lineNumber: 205,
-                                                        columnNumber: 19
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                        className: "jsx-727981671509cefd" + " " + "cell wrap",
-                                                        children: [
-                                                            r.ownerName || "—",
-                                                            r.ownerRole ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                className: "jsx-727981671509cefd" + " " + "muted",
-                                                                children: [
-                                                                    " (",
-                                                                    r.ownerRole,
-                                                                    ")"
-                                                                ]
-                                                            }, void 0, true, {
-                                                                fileName: "[project]/app/leads/page.jsx",
-                                                                lineNumber: 209,
-                                                                columnNumber: 23
-                                                            }, this) : null
-                                                        ]
-                                                    }, void 0, true, {
-                                                        fileName: "[project]/app/leads/page.jsx",
-                                                        lineNumber: 206,
-                                                        columnNumber: 19
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                        className: "jsx-727981671509cefd" + " " + "cell mono",
-                                                        children: r.documentNumber || "—"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/app/leads/page.jsx",
-                                                        lineNumber: 212,
-                                                        columnNumber: 19
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                        className: "jsx-727981671509cefd" + " " + "cell",
-                                                        children: r.filingDate ? new Date(r.filingDate).toLocaleDateString() : "—"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/app/leads/page.jsx",
-                                                        lineNumber: 213,
-                                                        columnNumber: 19
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                        className: "jsx-727981671509cefd" + " " + "cell muted",
-                                                        children: r.source || "—"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/app/leads/page.jsx",
-                                                        lineNumber: 218,
-                                                        columnNumber: 19
-                                                    }, this)
-                                                ]
-                                            }, r.id, true, {
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/app/leads/page.jsx",
+                                lineNumber: 181,
+                                columnNumber: 13
+                            }, this)
+                        }, void 0, false, {
+                            fileName: "[project]/app/leads/page.jsx",
+                            lineNumber: 180,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
+                            className: "jsx-bf03fcd7164bdefe",
+                            children: [
+                                rows.map((r)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tr", {
+                                        className: "jsx-bf03fcd7164bdefe" + " " + "row",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Td, {
+                                                children: r.businessName
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/leads/page.jsx",
+                                                lineNumber: 196,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Td, {
+                                                children: r.city || "—"
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/leads/page.jsx",
+                                                lineNumber: 197,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Td, {
+                                                children: r.state || "—"
+                                            }, void 0, false, {
                                                 fileName: "[project]/app/leads/page.jsx",
                                                 lineNumber: 198,
                                                 columnNumber: 17
-                                            }, this)),
-                                        !loading && rows.length === 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tr", {
-                                            className: "jsx-727981671509cefd",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                colSpan: 9,
-                                                className: "jsx-727981671509cefd" + " " + "empty",
-                                                children: "No results"
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Td, {
+                                                children: r.address || "—"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/leads/page.jsx",
-                                                lineNumber: 224,
-                                                columnNumber: 19
+                                                lineNumber: 199,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Td, {
+                                                children: r.zip || "—"
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/leads/page.jsx",
+                                                lineNumber: 200,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Td, {
+                                                children: [
+                                                    r.ownerName || "—",
+                                                    r.ownerRole ? ` (${r.ownerRole})` : ""
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/app/leads/page.jsx",
+                                                lineNumber: 201,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Td, {
+                                                children: r.documentNumber || "—"
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/leads/page.jsx",
+                                                lineNumber: 205,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Td, {
+                                                children: r.filingDate ? new Date(r.filingDate).toLocaleDateString() : "—"
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/leads/page.jsx",
+                                                lineNumber: 206,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Td, {
+                                                children: r.source || "—"
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/leads/page.jsx",
+                                                lineNumber: 211,
+                                                columnNumber: 17
                                             }, this)
-                                        }, void 0, false, {
-                                            fileName: "[project]/app/leads/page.jsx",
-                                            lineNumber: 223,
-                                            columnNumber: 17
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
+                                        ]
+                                    }, r.id, true, {
+                                        fileName: "[project]/app/leads/page.jsx",
+                                        lineNumber: 195,
+                                        columnNumber: 15
+                                    }, this)),
+                                !loading && rows.length === 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tr", {
+                                    className: "jsx-bf03fcd7164bdefe",
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
+                                        colSpan: 9,
+                                        className: "jsx-bf03fcd7164bdefe" + " " + "empty",
+                                        children: "No results"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/leads/page.jsx",
+                                        lineNumber: 216,
+                                        columnNumber: 17
+                                    }, this)
+                                }, void 0, false, {
                                     fileName: "[project]/app/leads/page.jsx",
-                                    lineNumber: 196,
-                                    columnNumber: 13
+                                    lineNumber: 215,
+                                    columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/leads/page.jsx",
-                            lineNumber: 182,
+                            lineNumber: 193,
                             columnNumber: 11
                         }, this)
-                    }, void 0, false, {
-                        fileName: "[project]/app/leads/page.jsx",
-                        lineNumber: 181,
-                        columnNumber: 9
-                    }, this)
-                ]
-            }, void 0, true, {
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/app/leads/page.jsx",
+                    lineNumber: 179,
+                    columnNumber: 9
+                }, this)
+            }, void 0, false, {
                 fileName: "[project]/app/leads/page.jsx",
-                lineNumber: 113,
+                lineNumber: 178,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "jsx-727981671509cefd" + " " + "spacer",
+                className: "jsx-bf03fcd7164bdefe" + " " + "mt",
                 children: pagination
             }, void 0, false, {
                 fileName: "[project]/app/leads/page.jsx",
-                lineNumber: 234,
+                lineNumber: 225,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$styled$2d$jsx$2f$style$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                id: "727981671509cefd",
-                children: ".jsx-727981671509cefd:root{--radius:12px;--border:#eaeaea;--border-strong:#e3e3e3;--bg:#fff;--bg-subtle:#fafafa;--bg-zebra:#fbfbfb;--text:#1f2328;--muted:#6b7280;--shadow:0 8px 24px #0000000f}.container.jsx-727981671509cefd{max-width:1400px;color:var(--text);margin:0 auto;padding:28px;font-size:16px;line-height:1.4}.toolbar.jsx-727981671509cefd{flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;display:flex}.title.jsx-727981671509cefd{letter-spacing:.2px;font-size:28px;font-weight:700}.toolbar-actions.jsx-727981671509cefd{gap:10px;display:flex}.btn.jsx-727981671509cefd{border:1px solid var(--border-strong);cursor:pointer;background:#fff;border-radius:10px;padding:10px 14px;font-size:15px;transition:all .15s}.btn.jsx-727981671509cefd:hover{box-shadow:var(--shadow);transform:translateY(-1px)}.btn.jsx-727981671509cefd:disabled{opacity:.55;cursor:not-allowed;box-shadow:none;transform:none}.spacer.jsx-727981671509cefd{margin-top:12px}.pagination.jsx-727981671509cefd{color:var(--muted);justify-content:space-between;align-items:center;font-size:15px;display:flex}.pager.jsx-727981671509cefd{align-items:center;gap:10px;display:flex}.page-indicator.jsx-727981671509cefd{color:var(--text)}.card.jsx-727981671509cefd{border:1px solid var(--border);border-radius:var(--radius);background:var(--bg);box-shadow:var(--shadow);margin-top:14px;overflow:hidden}.filters.jsx-727981671509cefd{background:var(--bg-subtle);border-bottom:1px solid var(--border);grid-template-columns:minmax(260px,1.5fr) minmax(160px,1fr) minmax(120px,.7fr) minmax(320px,1.7fr) minmax(130px,.7fr) minmax(260px,1.2fr) minmax(160px,.9fr);gap:10px;padding:14px;display:grid}.input.jsx-727981671509cefd{border:1px solid var(--border-strong);background:#fff;border-radius:10px;width:100%;padding:12px 14px;font-size:15px}.input.jsx-727981671509cefd::placeholder{color:#a0a0a0}.table-wrap.jsx-727981671509cefd{max-height:calc(100vh - 280px);overflow:auto}.table.jsx-727981671509cefd{border-collapse:separate;border-spacing:0;width:100%;font-size:15.5px}thead.jsx-727981671509cefd th.jsx-727981671509cefd{z-index:2;border-bottom:1px solid var(--border);text-align:left;white-space:nowrap;background:#fff;padding:14px 12px;position:sticky;top:0}tbody.jsx-727981671509cefd tr.jsx-727981671509cefd{transition:background .12s}tbody.jsx-727981671509cefd tr.zebra.jsx-727981671509cefd{background:var(--bg-zebra)}tbody.jsx-727981671509cefd tr.jsx-727981671509cefd:hover{background:#f5faff}.cell.jsx-727981671509cefd{border-bottom:1px solid var(--border);vertical-align:top;white-space:nowrap;padding:14px 12px}.wrap.jsx-727981671509cefd{white-space:normal;word-break:break-word;overflow-wrap:anywhere;max-width:520px}.mono.jsx-727981671509cefd{letter-spacing:.2px;font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.muted.jsx-727981671509cefd{color:var(--muted)}.empty.jsx-727981671509cefd{text-align:center;color:var(--muted);padding:30px}.pill.jsx-727981671509cefd{color:#4338ca;background:#eef2ff;border:1px solid #e0e7ff;border-radius:999px;padding:3px 8px;font-size:12px;line-height:1;display:inline-block}"
+                id: "bf03fcd7164bdefe",
+                children: ".wrap.jsx-bf03fcd7164bdefe{max-width:1200px;margin:0 auto;padding:24px}.mt.jsx-bf03fcd7164bdefe{margin-top:10px}.header.jsx-bf03fcd7164bdefe{flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:8px;display:flex}.title.jsx-bf03fcd7164bdefe{font-size:18px;font-weight:600}.actions.jsx-bf03fcd7164bdefe{gap:8px;display:flex}.btn.jsx-bf03fcd7164bdefe{cursor:pointer;border-radius:10px;padding:8px 12px;font-size:.9rem;transition:background .15s,border-color .15s}.btn.ghost.jsx-bf03fcd7164bdefe{color:#374151;background:#fff;border:1px solid #d1d5db}.btn.ghost.jsx-bf03fcd7164bdefe:hover{background:#f9fafb}.btn.jsx-bf03fcd7164bdefe:disabled{opacity:.5;cursor:not-allowed}.pagination.jsx-bf03fcd7164bdefe{color:#555;justify-content:space-between;align-items:center;font-size:14px;display:flex}.pager.jsx-bf03fcd7164bdefe{align-items:center;gap:8px;display:flex}.filterCard.jsx-bf03fcd7164bdefe{background:#f9fafbe6;border:1px solid #e5e7eb;border-radius:12px;margin-top:12px;padding:16px}.filterGrid.jsx-bf03fcd7164bdefe{grid-template-columns:repeat(1,minmax(0,1fr));gap:12px;display:grid}@media (width>=640px){.filterGrid.jsx-bf03fcd7164bdefe{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (width>=1024px){.filterGrid.jsx-bf03fcd7164bdefe{grid-template-columns:repeat(6,minmax(0,1fr))}}.box.jsx-bf03fcd7164bdefe{background:#fff;border:1px solid #d1d5db;border-radius:10px;width:100%;padding:8px 12px;font-size:.9rem;box-shadow:0 1px 1px #00000008}.box.jsx-bf03fcd7164bdefe::placeholder{color:#9ca3af}.box.jsx-bf03fcd7164bdefe:focus{border-color:#3b82f6;outline:none;box-shadow:0 0 0 2px #3b82f659}.tableWrap.jsx-bf03fcd7164bdefe{border:1px solid #eee;border-radius:8px;margin-top:10px;overflow-x:auto}.table.jsx-bf03fcd7164bdefe{border-collapse:collapse;width:100%;font-size:14px}thead.jsx-bf03fcd7164bdefe tr.jsx-bf03fcd7164bdefe th.jsx-bf03fcd7164bdefe{text-align:left;white-space:nowrap;background:#fff;border-bottom:1px solid #eee;padding:10px}.row.jsx-bf03fcd7164bdefe{border-top:1px solid #f0f0f0}td.jsx-bf03fcd7164bdefe{vertical-align:top;white-space:nowrap;padding:10px}.empty.jsx-bf03fcd7164bdefe{text-align:center;color:#888;padding:24px}"
             }, void 0, false, void 0, this)
         ]
     }, void 0, true, {
         fileName: "[project]/app/leads/page.jsx",
-        lineNumber: 108,
+        lineNumber: 110,
         columnNumber: 5
     }, this);
 }
 _s(LeadsPage, "q2jYPXSc+LbW0VO7JOfsVYbcle4=");
 _c = LeadsPage;
-var _c;
+/* small presentational helpers */ function Th({ children }) {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
+        children: children
+    }, void 0, false, {
+        fileName: "[project]/app/leads/page.jsx",
+        lineNumber: 370,
+        columnNumber: 10
+    }, this);
+}
+_c1 = Th;
+function Td({ children }) {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
+        children: children
+    }, void 0, false, {
+        fileName: "[project]/app/leads/page.jsx",
+        lineNumber: 373,
+        columnNumber: 10
+    }, this);
+}
+_c2 = Td;
+var _c, _c1, _c2;
 __turbopack_context__.k.register(_c, "LeadsPage");
+__turbopack_context__.k.register(_c1, "Th");
+__turbopack_context__.k.register(_c2, "Td");
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
     __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
 }

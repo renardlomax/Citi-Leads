@@ -104,7 +104,7 @@ export default function LeadsPage() {
           color: "#555",
         }}
       >
-        <div>{loading ? "Loading…" : `${total.toLocaleString()} results`}</div>
+        <div>{loading ? "Loading" : `${total.toLocaleString()} results`}</div>
         <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
           <button
             onClick={() => setPage((p) => Math.max(1, p - 1))}
@@ -166,7 +166,7 @@ export default function LeadsPage() {
         >
           {/* Matches column order below */}
           <input
-            placeholder="Business name…"
+            placeholder="Business name"
             value={name}
             onChange={(e) => {
               setName(e.target.value);
@@ -175,7 +175,7 @@ export default function LeadsPage() {
             style={inp}
           />
           <input
-            placeholder="City…"
+            placeholder="City"
             value={city}
             onChange={(e) => {
               setCity(e.target.value);
@@ -184,7 +184,7 @@ export default function LeadsPage() {
             style={inp}
           />
           <input
-            placeholder="State…"
+            placeholder="State"
             value={state}
             onChange={(e) => {
               setState(e.target.value);
@@ -193,7 +193,7 @@ export default function LeadsPage() {
             style={inp}
           />
           <input
-            placeholder="Address…"
+            placeholder="Address"
             value={address}
             onChange={(e) => {
               setAddress(e.target.value);
@@ -202,7 +202,7 @@ export default function LeadsPage() {
             style={inp}
           />
           <input
-            placeholder="Zip…"
+            placeholder="Zip"
             value={zip}
             onChange={(e) => {
               setZip(e.target.value);
@@ -211,7 +211,7 @@ export default function LeadsPage() {
             style={inp}
           />
           <input
-            placeholder="Owner…"
+            placeholder="Owner"
             value={owner}
             onChange={(e) => {
               setOwner(e.target.value);
@@ -280,11 +280,17 @@ export default function LeadsPage() {
 
 /* small presentational helpers */
 const inp = {
-  border: "1px solid #ddd",
-  borderRadius: 6,
-  padding: "8px 10px",
+  background: "#fff",
+  border: "1px solid #d1d5db",
+  borderRadius: 10,
+  padding: "10px 12px",
   width: "100%",
+  boxSizing: "border-box",
+  boxShadow: "0 1px 1px rgba(0,0,0,0.03)",
+  marginRight: 8,   // ← space from the field to the right
+  marginBottom: 10, // ← space below (wraps nicely on small screens)
 };
+
 
 function Th({ children }) {
   return (

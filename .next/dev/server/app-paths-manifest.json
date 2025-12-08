@@ -1,5 +1,4 @@
 {
   "/api/leads/route": "app/api/leads/route.js",
-  "/leads/page": "app/leads/page.js",
-  "/page": "app/page.js"
+  "/leads/page": "app/leads/page.js"
 }
