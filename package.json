@@ -6,11 +6,11 @@
     "start": "next start",
     "ingest": "node scripts/ingest-csv.js",
     "enrich": "node scripts/enrich.js"
-    
   },
   "dependencies": {
     "@prisma/client": "^6.18.0",
     "autoprefixer": "^10.4.21",
+    "dotenv": "^17.2.3",
     "next": "^16.0.1",
     "node-fetch": "^3.3.2",
     "postcss": "^8.5.6",
