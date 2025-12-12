@@ -15,6 +15,7 @@ CREATE TABLE "Lead" (
     "phone" TEXT,
     "aiScore" INTEGER,
     "source" TEXT,
+    "test" TEXT,
 
     CONSTRAINT "Lead_pkey" PRIMARY KEY ("id")
 );

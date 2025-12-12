@@ -1,3 +1,4 @@
+// app/leads/page.jsx (or wherever your LeadsPage lives)
 "use client";
 import { useEffect, useMemo, useState } from "react";
 
@@ -144,7 +145,7 @@ export default function LeadsPage() {
       {header}
       <div style={{ marginTop: 10 }}>{pagination}</div>
 
-      {/* Filter row (like Prisma Studio) */}
+      {/* Filter row */}
       <div
         style={{
           marginTop: 12,
@@ -157,66 +158,53 @@ export default function LeadsPage() {
           style={{
             display: "grid",
             gridTemplateColumns:
-              "minmax(220px,1.5fr) minmax(140px,1fr) minmax(100px,.6fr) minmax(240px,1.6fr) minmax(110px,.7fr) minmax(220px,1.2fr) minmax(150px,1fr)",
+              "minmax(160px,1fr) minmax(220px,1.5fr) minmax(140px,1fr) minmax(100px,.6fr) minmax(240px,1.6fr) minmax(110px,.7fr) minmax(220px,1.2fr)",
             gap: 8,
             padding: 10,
             background: "#fafafa",
             borderBottom: "1px solid #eee",
           }}
         >
-          {/* Matches column order below */}
+          <input
+            placeholder="Doc #"
+            value={doc}
+            onChange={(e) => { setDoc(e.target.value); setPage(1); }}
+            style={inp}
+          />
           <input
             placeholder="Business name"
             value={name}
-            onChange={(e) => {
-              setName(e.target.value);
-              setPage(1);
-            }}
+            onChange={(e) => { setName(e.target.value); setPage(1); }}
             style={inp}
           />
           <input
             placeholder="City"
             value={city}
-            onChange={(e) => {
-              setCity(e.target.value);
-              setPage(1);
-            }}
+            onChange={(e) => { setCity(e.target.value); setPage(1); }}
             style={inp}
           />
           <input
             placeholder="State"
             value={state}
-            onChange={(e) => {
-              setState(e.target.value);
-              setPage(1);
-            }}
+            onChange={(e) => { setState(e.target.value); setPage(1); }}
             style={inp}
           />
           <input
             placeholder="Address"
             value={address}
-            onChange={(e) => {
-              setAddress(e.target.value);
-              setPage(1);
-            }}
+            onChange={(e) => { setAddress(e.target.value); setPage(1); }}
             style={inp}
           />
           <input
             placeholder="Zip"
             value={zip}
-            onChange={(e) => {
-              setZip(e.target.value);
-              setPage(1);
-            }}
+            onChange={(e) => { setZip(e.target.value); setPage(1); }}
             style={inp}
           />
           <input
             placeholder="Owner"
             value={owner}
-            onChange={(e) => {
-              setOwner(e.target.value);
-              setPage(1);
-            }}
+            onChange={(e) => { setOwner(e.target.value); setPage(1); }}
             style={inp}
           />
         </div>
@@ -234,6 +222,10 @@ export default function LeadsPage() {
                 <Th>Owner</Th>
                 <Th>Doc #</Th>
                 <Th>Filed</Th>
+                <Th>Domain</Th>
+                <Th>Facebook</Th>
+                <Th>Instagram</Th>
+                <Th>TikTok</Th>
                 <Th>Source</Th>
               </tr>
             </thead>
@@ -250,20 +242,17 @@ export default function LeadsPage() {
                     {r.ownerRole ? ` (${r.ownerRole})` : ""}
                   </Td>
                   <Td>{r.documentNumber || "—"}</Td>
-                  <Td>
-                    {r.filingDate
-                      ? new Date(r.filingDate).toLocaleDateString()
-                      : "—"}
-                  </Td>
+                  <Td>{r.filingDate ? new Date(r.filingDate).toLocaleDateString() : "—"}</Td>
+                  <Td>{r.domain || r.website || "—"}</Td>
+                  <Td>{linkWithBadge(r.facebookUrl, r.facebookConfidence)}</Td>
+                  <Td>{linkWithBadge(r.instagramUrl, r.instagramConfidence)}</Td>
+                  <Td>{linkWithBadge(r.tiktokUrl, r.tiktokConfidence)}</Td>
                   <Td>{r.source || "—"}</Td>
                 </tr>
               ))}
               {!loading && rows.length === 0 && (
                 <tr>
-                  <td
-                    colSpan={9}
-                    style={{ padding: 24, textAlign: "center", color: "#888" }}
-                  >
+                  <td colSpan={13} style={{ padding: 24, textAlign: "center", color: "#888" }}>
                     No results
                   </td>
                 </tr>
@@ -287,10 +276,9 @@ const inp = {
   width: "100%",
   boxSizing: "border-box",
   boxShadow: "0 1px 1px rgba(0,0,0,0.03)",
-  marginRight: 8,   // ← space from the field to the right
-  marginBottom: 10, // ← space below (wraps nicely on small screens)
+  marginRight: 8,
+  marginBottom: 10,
 };
-
 
 function Th({ children }) {
   return (
@@ -311,5 +299,29 @@ function Td({ children }) {
     <td style={{ padding: 10, verticalAlign: "top", whiteSpace: "nowrap" }}>
       {children}
     </td>
+  );
+}
+
+function linkWithBadge(url, conf) {
+  if (!url) return "—";
+  return (
+    <span style={{ display: "inline-flex", alignItems: "center", gap: 8 }}>
+      <a href={url} target="_blank" rel="noreferrer">Open</a>
+      {typeof conf === "number" && (
+        <span
+          style={{
+            fontSize: 12,
+            padding: "2px 6px",
+            borderRadius: 10,
+            border: "1px solid #ddd",
+            background:
+              conf >= 90 ? "#e8f8ec" : conf >= 80 ? "#f5f9ff" : "#fff8e6",
+            color: "#444",
+          }}
+        >
+          {conf}
+        </span>
+      )}
+    </span>
   );
 }

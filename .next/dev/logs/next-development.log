@@ -1,7 +1,9 @@
-[00:00:01.290] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
-[00:00:01.496] Server  LOG      ✓ Ready in 1058ms
-[00:00:06.118] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:06.287] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+[00:00:02.883] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[00:00:03.491] Server  LOG      ✓ Ready in 2.4s
+[00:00:06.815] Server  LOG      ○ Compiling /leads ...
+[00:00:08.861] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:21.701] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:21.889] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
 
 - A server/client branch `if (typeof window !== 'undefined')`.
 - Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
@@ -30,7 +32,7 @@ It can also happen if the client has a browser extension installed which messes 
                         <html lang="en">
                           <body
                             style={{fontFamily:"ui-sans-se..."}}
--                           data-new-gr-c-s-check-loaded="14.1265.0"
+-                           data-new-gr-c-s-check-loaded="14.1266.0"
 -                           data-gr-ext-installed=""
                           >
                   ...

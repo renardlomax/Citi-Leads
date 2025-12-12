@@ -31,17 +31,26 @@ model Lead {
   // owner/contact
   ownerName      String?
   ownerRole      String?
-  website        String?
+  website        String?     // e.g. https://example.com
+  domain         String?     // e.g. example.com (handy for enrichment)
   email          String?
   phone          String?
 
-  // Add these to your Lead model (optional but recommended)
-enrichmentStatus     String?   // 'pending' | 'done' | 'skipped' | 'failed'
-enrichmentAttempts   Int?      @default(0)
-lastEnrichedAt       DateTime?
-enrichmentConfidence Int?      // 0-100
-enrichmentProvider   String?   // 'hunter' | 'serpapi' | 'places' | etc.
+  // enrichment meta (optional but recommended)
+  enrichmentStatus     String?    // 'pending' | 'done' | 'skipped' | 'failed'
+  enrichmentAttempts   Int?       @default(0)
+  lastEnrichedAt       DateTime?
+  enrichmentConfidence Int?
+  enrichmentProvider   String?    // 'hunter' | 'serpapi' | 'places' | etc.
 
+  // socials (NEW)
+  facebookUrl          String?
+  instagramUrl         String?
+  tiktokUrl            String?
+  facebookConfidence   Int?
+  instagramConfidence  Int?
+  tiktokConfidence     Int?
+  socialCheckedAt      DateTime?
 
   // scoring / provenance
   aiScore        Int?
